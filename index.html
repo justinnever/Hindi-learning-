@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>30-Day Hindi Practice Course</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><span class="brand-mark">हि</span><span>Hindi Practice Course</span></a>
+      <div class="nav-links">
+        <a href="#plan">30-Day Plan</a>
+        <a href="../english-course/index.html">English Course</a>
+        <a href="../index.html">API Course</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">For English speakers</span>
+        <h1>Learn Hindi in 30 days with daily vocabulary and conversations.</h1>
+        <p>Each day gives you 50 Hindi words or phrases with Hindi script, English-letter pronunciation, and English meaning. You also practice office conversation, friendly conversation, and job/interview conversation.</p>
+        <div class="hero-actions">
+          <a class="button" href="#plan">Start Day 1</a>
+          <a class="button secondary" href="#roadmap">View roadmap</a>
+        </div>
+      </div>
+      <div class="phrase-card">
+        <div class="phrase-top">
+          <span>Today's Useful Hindi</span>
+          <span class="status">Practice aloud</span>
+        </div>
+        <div class="phrase-body">
+          <div class="phrase-line"><strong>नमस्ते</strong> - namaste - Hello</div>
+          <div class="phrase-line"><strong>आप कैसे हैं?</strong> - aap kaise hain? - How are you?</div>
+          <div class="phrase-line"><strong>मुझे हिंदी सीखनी है</strong> - mujhe Hindi seekhni hai - I want to learn Hindi</div>
+          <div class="phrase-line"><strong>कृपया धीरे बोलिए</strong> - kripya dheere boliye - Please speak slowly</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="main">
+    <section class="wrap" id="roadmap">
+      <h2 class="section-title">30-Day Roadmap</h2>
+      <p class="lead">Practice 50 words per day. Say each Hindi word aloud, then use 5 words in a short sentence.</p>
+      <div class="roadmap">
+        <article class="road-card">
+          <h3>Days 1-6</h3>
+          <p>Greetings, people, numbers, time, daily verbs, and simple questions.</p>
+        </article>
+        <article class="road-card">
+          <h3>Days 7-12</h3>
+          <p>Office words, meetings, email, planning, teamwork, and polite requests.</p>
+        </article>
+        <article class="road-card">
+          <h3>Days 13-18</h3>
+          <p>Friendly conversation, travel, food, feelings, family, and daily life.</p>
+        </article>
+        <article class="road-card">
+          <h3>Days 19-24</h3>
+          <p>Job vocabulary, interviews, skills, salary, responsibilities, and career goals.</p>
+        </article>
+        <article class="road-card">
+          <h3>Days 25-30</h3>
+          <p>Advanced workplace Hindi, presentations, problem solving, leadership, and review.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap main" id="plan">
+      <h2 class="section-title">Interactive 30-Day Hindi Plan</h2>
+      <p class="lead">Choose any day. Use search inside the daily vocabulary table to find a word quickly.</p>
+
+      <div class="dashboard">
+        <aside class="sidebar">
+          <div class="progress-box">
+            <div class="progress-bar"><div class="progress-fill" data-progress-fill></div></div>
+            <p data-progress-text>0 of 30 days complete</p>
+          </div>
+          <div class="day-list" data-day-list></div>
+        </aside>
+
+        <article class="lesson-panel" data-lesson></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Practice method: read Hindi, say the Roman pronunciation, understand the English meaning, then use the word in your own sentence.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
